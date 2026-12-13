@@ -1,0 +1,17 @@
+% Five-Method Extended FDIR Ablation Table (N=5 Live HIL, COM4)
+\begin{table*}[t]
+\centering
+\caption{Five-Method FDIR Ablation Across $N = 5$ Live HIL Runs (Mean $\pm$ SD, 8,965 Samples)}
+\label{tab:fdir_ablation_5methods}
+\begin{tabular}{lcccccc}
+\toprule
+Method & Steady FAR (\%) & Raw FAR (\%) & MDR (\%) & F1-Score & Bias $t_d$ (s) & Jam $t_d$ (ms) \\
+\midrule
+Method A (Static-Threshold) & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 57.14 $\pm$ 0.03 & 0.6001 $\pm$ 0.0003 & Missed & 0.0 $\pm$ 0.0 \\
+Method B (Naive-Frozen-EMA) & 34.57 $\pm$ 12.48 & 35.13 $\pm$ 11.03 & 8.05 $\pm$ 3.81 & 0.8532 $\pm$ 0.0205 & 5.73 $\pm$ 0.88 & 409.2 $\pm$ 7.2 \\
+Method C1 (Adaptive-EMA-NoSlope) & 0.32 $\pm$ 0.20 & 8.04 $\pm$ 1.20 & 36.12 $\pm$ 0.84 & 0.7533 $\pm$ 0.0100 & 5.73 $\pm$ 0.88 & 2006.4 $\pm$ 8.8 \\
+Method C2 (Unbuffered-Proposed-N1) & 0.00 $\pm$ 0.00 & 2.41 $\pm$ 1.20 & 31.91 $\pm$ 0.84 & 0.8019 $\pm$ 0.0100 & 1.71 $\pm$ 0.89 & 1809.6 $\pm$ 7.1 \\
+Method C3 (Proposed-FDIR-Full) & 0.00 $\pm$ 0.00 & 12.86 $\pm$ 0.96 & 15.29 $\pm$ 1.24 & 0.8738 $\pm$ 0.0097 & 4.72 $\pm$ 0.65 & 203.0 $\pm$ 0.0 \\
+\bottomrule
+\end{tabular}
+\end{table*}

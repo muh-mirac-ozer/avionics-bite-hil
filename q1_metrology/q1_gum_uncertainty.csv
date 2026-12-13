@@ -1,0 +1,5 @@
+channel,unit,operating_point,type_a_std_uA,dof_uA,type_b_components,type_b_combined_uB,combined_u_c,coverage_k,expanded_U_95
+HC-SR04 Distance d,cm,"d_mean=6.47 cm, T_mean=23.16 C",0.07425,3413,timer_4us=0.01994; c_sound_T=0.01310,0.02386,0.07798,2.0,0.156
+MQ-135 Ratio r_g (clean air),-,ADC=ADC0=100.3 LSB (r_g=1.00),0.01873,1389,10bit_ADC=0.2887 LSB; d_rg/d_ADC=-0.01105; d_rg/d_ADC0=0.01105,0.00451,0.01926,2.0,0.0385
+MQ-135 Ratio r_g (threshold),-,"ADC=146.6, ADC0=100.3 LSB (r_g=0.65)",0.01873,1389,10bit_ADC=0.2887 LSB; d_rg/d_ADC=-0.00518; d_rg/d_ADC0=0.00718,0.00256,0.0189,2.0,0.0378
+DHT11 Temperature T,degC,T_mean=23.16 C,0.01182,1389,quant_1C=0.28868; datasheet_2C=1.15470,1.19024,1.1903,2.0,2.3806

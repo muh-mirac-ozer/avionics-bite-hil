@@ -1,0 +1,440 @@
+{
+  "coordinate_frame": "Origin at inner cavity floor center (X: front -100 to rear +100, Y: -75 to +75, Z: 0 to 120 mm)",
+  "enclosure_inner_mm": [
+    200.0,
+    150.0,
+    120.0
+  ],
+  "wall_thickness_mm": 3.0,
+  "enclosure_outer_mm": [
+    206.0,
+    156.0,
+    126.0
+  ],
+  "hinge_axis_xz_mm": [
+    -98.0,
+    69.0
+  ],
+  "flap_dimensions_mm": {
+    "width_y": 58.0,
+    "length": 38.0,
+    "thickness": 3.0
+  },
+  "hcsr04_face_center_mm": [
+    -37.8959,
+    0.0,
+    100.8198
+  ],
+  "hcsr04_beam_unit_vector": [
+    -0.707107,
+    0.0,
+    -0.707107
+  ],
+  "analytical_formula": {
+    "equation_mm": "d(theta) = M_mm - K_mm * tan(theta_deg - alpha_deg)",
+    "M_mm": 65.0,
+    "K_mm": 20.0,
+    "alpha_deg": 45.0,
+    "valid_range_deg": [
+      0.0,
+      90.0
+    ]
+  },
+  "ray_mesh_verification": [
+    {
+      "theta_deg": 0.0,
+      "analytical_d_mm": 85.0,
+      "cad_ray_d_mm": 85.0,
+      "abs_error_mm": 0.0
+    },
+    {
+      "theta_deg": 30.0,
+      "analytical_d_mm": 70.359,
+      "cad_ray_d_mm": 70.359,
+      "abs_error_mm": 0.0
+    },
+    {
+      "theta_deg": 60.0,
+      "analytical_d_mm": 59.641,
+      "cad_ray_d_mm": 59.641,
+      "abs_error_mm": 0.0
+    },
+    {
+      "theta_deg": 90.0,
+      "analytical_d_mm": 45.0,
+      "cad_ray_d_mm": 45.0,
+      "abs_error_mm": 0.0
+    }
+  ],
+  "step_validation": {
+    "0deg": {
+      "all_solids_valid": true,
+      "total_volume_mm3": 544767.981,
+      "bbox_min_mm": [
+        -103.0,
+        -78.0,
+        -3.0
+      ],
+      "bbox_max_mm": [
+        103.0,
+        78.0,
+        123.0
+      ],
+      "bbox_size_mm": [
+        206.0,
+        156.0,
+        126.0
+      ],
+      "parts": {
+        "Enclosure_Shell": {
+          "valid": true,
+          "volume_mm3": 435816.0
+        },
+        "LRU_Heat_Source_15W": {
+          "valid": true,
+          "volume_mm3": 54000.0
+        },
+        "Intake_Flap": {
+          "valid": true,
+          "volume_mm3": 6612.0
+        },
+        "HCSR04_Module": {
+          "valid": true,
+          "volume_mm3": 14400.0
+        },
+        "HCSR04_Bracket": {
+          "valid": true,
+          "volume_mm3": 3587.981
+        },
+        "SG90_Bracket": {
+          "valid": true,
+          "volume_mm3": 14352.0
+        },
+        "DHT11_Bracket": {
+          "valid": true,
+          "volume_mm3": 6000.0
+        },
+        "MQ_Gas_Bracket": {
+          "valid": true,
+          "volume_mm3": 10000.0
+        }
+      },
+      "step_file": "enclosure_0deg.step",
+      "file_size_bytes": 236402
+    },
+    "30deg": {
+      "all_solids_valid": true,
+      "total_volume_mm3": 544767.981,
+      "bbox_min_mm": [
+        -103.0,
+        -78.0,
+        -3.0
+      ],
+      "bbox_max_mm": [
+        103.0,
+        78.0,
+        123.0
+      ],
+      "bbox_size_mm": [
+        206.0,
+        156.0,
+        126.0
+      ],
+      "parts": {
+        "Enclosure_Shell": {
+          "valid": true,
+          "volume_mm3": 435816.0
+        },
+        "LRU_Heat_Source_15W": {
+          "valid": true,
+          "volume_mm3": 54000.0
+        },
+        "Intake_Flap": {
+          "valid": true,
+          "volume_mm3": 6612.0
+        },
+        "HCSR04_Module": {
+          "valid": true,
+          "volume_mm3": 14400.0
+        },
+        "HCSR04_Bracket": {
+          "valid": true,
+          "volume_mm3": 3587.981
+        },
+        "SG90_Bracket": {
+          "valid": true,
+          "volume_mm3": 14352.0
+        },
+        "DHT11_Bracket": {
+          "valid": true,
+          "volume_mm3": 6000.0
+        },
+        "MQ_Gas_Bracket": {
+          "valid": true,
+          "volume_mm3": 10000.0
+        }
+      },
+      "step_file": "enclosure_30deg.step",
+      "file_size_bytes": 237231
+    },
+    "60deg": {
+      "all_solids_valid": true,
+      "total_volume_mm3": 544767.981,
+      "bbox_min_mm": [
+        -103.0,
+        -78.0,
+        -3.0
+      ],
+      "bbox_max_mm": [
+        103.0,
+        78.0,
+        123.0
+      ],
+      "bbox_size_mm": [
+        206.0,
+        156.0,
+        126.0
+      ],
+      "parts": {
+        "Enclosure_Shell": {
+          "valid": true,
+          "volume_mm3": 435816.0
+        },
+        "LRU_Heat_Source_15W": {
+          "valid": true,
+          "volume_mm3": 54000.0
+        },
+        "Intake_Flap": {
+          "valid": true,
+          "volume_mm3": 6612.0
+        },
+        "HCSR04_Module": {
+          "valid": true,
+          "volume_mm3": 14400.0
+        },
+        "HCSR04_Bracket": {
+          "valid": true,
+          "volume_mm3": 3587.981
+        },
+        "SG90_Bracket": {
+          "valid": true,
+          "volume_mm3": 14352.0
+        },
+        "DHT11_Bracket": {
+          "valid": true,
+          "volume_mm3": 6000.0
+        },
+        "MQ_Gas_Bracket": {
+          "valid": true,
+          "volume_mm3": 10000.0
+        }
+      },
+      "step_file": "enclosure_60deg.step",
+      "file_size_bytes": 237231
+    },
+    "90deg": {
+      "all_solids_valid": true,
+      "total_volume_mm3": 544767.981,
+      "bbox_min_mm": [
+        -103.0,
+        -78.0,
+        -3.0
+      ],
+      "bbox_max_mm": [
+        103.0,
+        78.0,
+        123.0
+      ],
+      "bbox_size_mm": [
+        206.0,
+        156.0,
+        126.0
+      ],
+      "parts": {
+        "Enclosure_Shell": {
+          "valid": true,
+          "volume_mm3": 435816.0
+        },
+        "LRU_Heat_Source_15W": {
+          "valid": true,
+          "volume_mm3": 54000.0
+        },
+        "Intake_Flap": {
+          "valid": true,
+          "volume_mm3": 6612.0
+        },
+        "HCSR04_Module": {
+          "valid": true,
+          "volume_mm3": 14400.0
+        },
+        "HCSR04_Bracket": {
+          "valid": true,
+          "volume_mm3": 3587.981
+        },
+        "SG90_Bracket": {
+          "valid": true,
+          "volume_mm3": 14352.0
+        },
+        "DHT11_Bracket": {
+          "valid": true,
+          "volume_mm3": 6000.0
+        },
+        "MQ_Gas_Bracket": {
+          "valid": true,
+          "volume_mm3": 10000.0
+        }
+      },
+      "step_file": "enclosure_90deg.step",
+      "file_size_bytes": 236403
+    }
+  },
+  "stl_validation": {
+    "stl_file": "assembly_full.stl",
+    "nominal_angle_deg": 30.0,
+    "is_watertight": true,
+    "is_volume": true,
+    "triangle_count": 240,
+    "mesh_volume_mm3": 543903.978,
+    "bbox_size_mm": [
+      206.0,
+      156.0,
+      126.0
+    ],
+    "file_size_bytes": 12084
+  },
+  "lookup_table": [
+    {
+      "angle_deg": 0,
+      "expected_distance_mm": 85.0,
+      "expected_distance_cm": 8.5,
+      "flap_hit_span_mm": 28.284,
+      "within_flap_aperture": true
+    },
+    {
+      "angle_deg": 5,
+      "expected_distance_mm": 81.782,
+      "expected_distance_cm": 8.1782,
+      "flap_hit_span_mm": 26.108,
+      "within_flap_aperture": true
+    },
+    {
+      "angle_deg": 10,
+      "expected_distance_mm": 79.004,
+      "expected_distance_cm": 7.9004,
+      "flap_hit_span_mm": 24.415,
+      "within_flap_aperture": true
+    },
+    {
+      "angle_deg": 15,
+      "expected_distance_mm": 76.547,
+      "expected_distance_cm": 7.6547,
+      "flap_hit_span_mm": 23.094,
+      "within_flap_aperture": true
+    },
+    {
+      "angle_deg": 20,
+      "expected_distance_mm": 74.326,
+      "expected_distance_cm": 7.4326,
+      "flap_hit_span_mm": 22.068,
+      "within_flap_aperture": true
+    },
+    {
+      "angle_deg": 25,
+      "expected_distance_mm": 72.279,
+      "expected_distance_cm": 7.2279,
+      "flap_hit_span_mm": 21.284,
+      "within_flap_aperture": true
+    },
+    {
+      "angle_deg": 30,
+      "expected_distance_mm": 70.359,
+      "expected_distance_cm": 7.0359,
+      "flap_hit_span_mm": 20.706,
+      "within_flap_aperture": true
+    },
+    {
+      "angle_deg": 35,
+      "expected_distance_mm": 68.527,
+      "expected_distance_cm": 6.8527,
+      "flap_hit_span_mm": 20.309,
+      "within_flap_aperture": true
+    },
+    {
+      "angle_deg": 40,
+      "expected_distance_mm": 66.75,
+      "expected_distance_cm": 6.675,
+      "flap_hit_span_mm": 20.076,
+      "within_flap_aperture": true
+    },
+    {
+      "angle_deg": 45,
+      "expected_distance_mm": 65.0,
+      "expected_distance_cm": 6.5,
+      "flap_hit_span_mm": 20.0,
+      "within_flap_aperture": true
+    },
+    {
+      "angle_deg": 50,
+      "expected_distance_mm": 63.25,
+      "expected_distance_cm": 6.325,
+      "flap_hit_span_mm": 20.076,
+      "within_flap_aperture": true
+    },
+    {
+      "angle_deg": 55,
+      "expected_distance_mm": 61.473,
+      "expected_distance_cm": 6.1473,
+      "flap_hit_span_mm": 20.309,
+      "within_flap_aperture": true
+    },
+    {
+      "angle_deg": 60,
+      "expected_distance_mm": 59.641,
+      "expected_distance_cm": 5.9641,
+      "flap_hit_span_mm": 20.706,
+      "within_flap_aperture": true
+    },
+    {
+      "angle_deg": 65,
+      "expected_distance_mm": 57.721,
+      "expected_distance_cm": 5.7721,
+      "flap_hit_span_mm": 21.284,
+      "within_flap_aperture": true
+    },
+    {
+      "angle_deg": 70,
+      "expected_distance_mm": 55.674,
+      "expected_distance_cm": 5.5674,
+      "flap_hit_span_mm": 22.068,
+      "within_flap_aperture": true
+    },
+    {
+      "angle_deg": 75,
+      "expected_distance_mm": 53.453,
+      "expected_distance_cm": 5.3453,
+      "flap_hit_span_mm": 23.094,
+      "within_flap_aperture": true
+    },
+    {
+      "angle_deg": 80,
+      "expected_distance_mm": 50.996,
+      "expected_distance_cm": 5.0996,
+      "flap_hit_span_mm": 24.415,
+      "within_flap_aperture": true
+    },
+    {
+      "angle_deg": 85,
+      "expected_distance_mm": 48.218,
+      "expected_distance_cm": 4.8218,
+      "flap_hit_span_mm": 26.108,
+      "within_flap_aperture": true
+    },
+    {
+      "angle_deg": 90,
+      "expected_distance_mm": 45.0,
+      "expected_distance_cm": 4.5,
+      "flap_hit_span_mm": 28.284,
+      "within_flap_aperture": true
+    }
+  ]
+}

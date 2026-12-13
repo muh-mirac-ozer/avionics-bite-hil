@@ -1,0 +1,6 @@
+method,n_runs,steady_state_far_pct_mean,steady_state_far_pct_std,raw_far_pct_mean,raw_far_pct_std,mdr_pct_mean,mdr_pct_std,f1_score_mean,f1_score_std,temp_bias_td_s_mean,temp_bias_td_s_std,servo_jam_td_ms_mean,servo_jam_td_ms_std,post_fault_latch_errors
+Method A (Static-Threshold),5,0.0,0.0,0.0,0.0,57.14,0.0274,0.6001,0.0003,,,0.0,0.0,0
+Method B (Naive-Frozen-EMA),5,34.572,12.4791,35.128,11.0314,8.046,3.8074,0.8532,0.0205,5.732,0.8788,409.2,7.1554,0
+Method C1 (Adaptive-EMA-NoSlope),5,0.32,0.196,8.04,1.2019,36.12,0.8442,0.7533,0.01,5.732,0.8788,2006.4,8.7636,0
+Method C2 (Unbuffered-Proposed-N1),5,0.0,0.0,2.414,1.1985,31.91,0.8442,0.8019,0.01,1.71,0.8889,1809.6,7.0569,0
+Method C3 (Proposed-FDIR-Full),5,0.0,0.0,12.862,0.9553,15.286,1.2383,0.8738,0.0097,4.724,0.6501,203.0,0.0,0

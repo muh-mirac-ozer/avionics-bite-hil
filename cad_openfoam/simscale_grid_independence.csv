@@ -1,0 +1,4 @@
+mesh_level,flap_angle_deg,simscale_fineness,cells,T_max_lru_C,pressure_drop_Pa,delta_T_pct,delta_P_pct
+Coarse,60,3,141452,35.02,3.4599,0.26,9.02
+Medium,60,5,508778,35.18,3.7949,0.20,0.21
+Fine,60,7,980689,35.11,3.8029,0.00,0.00

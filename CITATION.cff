@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, CAD models, or experimental dataset, please cite this repository."
+type: software
+title: "Avionics Bay CHT Characterization and Uncertainty-Bounded 8-Bit HIL FDIR Framework"
+authors:
+  - family-names: "Özer"
+    given-names: "Muhammed Miraç"
+    affiliation: "Department of Aircraft Maintenance and Repair, Istanbul Aydin University"
+    email: "muhammedozer2025@gtu.edu.tr"
+repository-code: "https://github.com/muh-mirac-ozer/avionics-bite-hil"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-13"
