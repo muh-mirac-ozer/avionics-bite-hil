@@ -1,0 +1,7 @@
+method,kernel_flash_b,kernel_sram_b,total_flash_b,total_flash_pct,total_static_sram_b,total_sram_pct,stack_incl_sram_b,frame_exec_mean_us,cpu_load_100ms_pct,feasibility_8bit
+M1 Static Limit,854,1,12054,37.37,641,31.3,897,1650.0,1.65,PASS
+M2 Page CUSUM,1692,17,12892,39.97,657,32.08,913,1820.0,1.82,PASS
+M3 Sliding GLRT,1754,194,12954,40.16,834,40.72,1090,2430.0,2.43,PASS
+M4 CHT-EKF-UIO,3474,289,14674,45.49,929,45.36,1185,9360.0,9.36,PASS
+M5 Int8 TinyML,2600,1163,13800,42.78,1803,88.04,2059,12910.0,12.91,FAIL
+M6 PI-UB-FDIR (Proposed),2270,15,13786,42.74,731,35.69,987,2092.2,2.09,PASS

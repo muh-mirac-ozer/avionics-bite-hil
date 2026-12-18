@@ -1,0 +1,72 @@
+{
+  "datasets": [
+    {
+      "dataset_id": "nasa_pcoe_rw25_40c",
+      "title": "PCoE Randomized Battery Usage Data Set (Cell RW25, 40 C Ambient)",
+      "authors": "Bole, Brian; Kulkarni, Chetan S.; Daigle, Matthew (NASA Ames PCoE)",
+      "year": 2014,
+      "doi": "10.5281/zenodo.15277374",
+      "source_url": "https://zenodo.org/api/records/15277374/files/4.%20RW_Skewed_High_40C_DataSet_2Post.zip/content",
+      "license": "CC-BY-4.0",
+      "raw_file": "C:\\Users\\MacBook\\Desktop\\AV_BATTERY\\avionics-bite-hil\\08_q1_upgrade\\external_datasets\\raw\\RW_Skewed_High_40C_DataSet_2Post.zip",
+      "raw_sha256": "8a185df53223ec4c6f1178890164b94461bf91a9e39a4426fe0d755dcb062498",
+      "csv_file": "C:\\Users\\MacBook\\Desktop\\AV_BATTERY\\avionics-bite-hil\\08_q1_upgrade\\external_datasets\\nasa_battery_40c_thermal.csv",
+      "csv_sha256": "6393c302a446083edab4b8a84f39827c66fc4ce11a02d5f06b6c4664d35baec6",
+      "sample_count": 12525,
+      "anomaly_samples": 1715,
+      "sampling_hz": 0.5,
+      "channels": [
+        "time_s",
+        "step_id",
+        "voltage_v",
+        "current_a",
+        "temp_c",
+        "temp_rate_c_s",
+        "gt_anomaly"
+      ],
+      "ground_truth_definition": "Sustained cell temperature >= 45.0 C (+5.0 C excursion above 40 C controlled chamber baseline) during high-load discharge steps."
+    },
+    {
+      "dataset_id": "uav_fd_m4_10",
+      "title": "UAV-FD Actuator Fault Dataset (NO_FAULT1 + FAULT_M4_10 Concatenated Benchmark)",
+      "authors": "Baldini, Alessandro; D'Alleva, Lorenzo; Felicetti, Riccardo",
+      "year": 2023,
+      "doi": "10.5281/zenodo.7648996",
+      "source_url": "https://zenodo.org/records/7648996",
+      "license": "CC-BY-4.0",
+      "raw_files": [
+        "C:\\Users\\MacBook\\Desktop\\AV_BATTERY\\avionics-bite-hil\\08_q1_upgrade\\external_datasets\\raw\\NO_FAULT1.mat",
+        "C:\\Users\\MacBook\\Desktop\\AV_BATTERY\\avionics-bite-hil\\08_q1_upgrade\\external_datasets\\raw\\FAULT_M4_10.mat"
+      ],
+      "raw_sha256": {
+        "NO_FAULT1.mat": "8fa683680232dae902d7c906853fb80f5b89ffb6b43ff8e97b708bd8f8473ba5",
+        "FAULT_M4_10.mat": "1e99ccf414ac483d1945982a79b966caed5fe3385d0967b126d4624d0ff1a913"
+      },
+      "csv_file": "C:\\Users\\MacBook\\Desktop\\AV_BATTERY\\avionics-bite-hil\\08_q1_upgrade\\external_datasets\\uav_fd_actuator_fault.csv",
+      "csv_sha256": "fc26d4cecf67eaa8cccf3e4dd7a2b01e11a5db481732f751363881774a027b61",
+      "sample_count": 2215,
+      "fault_samples": 1300,
+      "sampling_hz": 20.0,
+      "channels": [
+        "time_s",
+        "local_t_s",
+        "pwm_m1",
+        "pwm_m4",
+        "rpm_m1",
+        "rpm_m4",
+        "rpm_asym_rel",
+        "curr_m1_a",
+        "curr_m4_a",
+        "roll_err_deg",
+        "pitch_err_deg",
+        "att_err_rp",
+        "acc_z_m_s2",
+        "vibe_x_m_s2",
+        "vibe_y_m_s2",
+        "vibe_z_m_s2",
+        "gt_fault"
+      ],
+      "ground_truth_definition": "Airborne segment of NO_FAULT1 (gt_fault=0) concatenated with airborne segment of FAULT_M4_10 (motor 4 physical 10% blade damage actuator fault, gt_fault=1)."
+    }
+  ]
+}

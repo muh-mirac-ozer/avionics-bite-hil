@@ -1,0 +1,4 @@
+scenario,baseline_metric,reconfigured_metric,delta_gain,airflow_cutoff_pct
+A_Bypass_90_to_60_Pareto,37.28 C (90 deg steady),35.19 C (60 deg steady),-2.09 C | dP saved vs 30 deg: 45.54%,0.0
+B_Power_Surge_15W_to_30W,49.45 C peak (90 deg open-loop),45.11 C peak (active 60->30 deg),-4.34 C thermal margin gained,0.0
+C_Battery_VOC_Fire_Isolation,0.004229 kg/s intake (60 deg active),0.000036 kg/s intake (0 deg closed) | T_end=42.75 C,Transient rise +7.57 C bounded below 43.01 C,99.15
